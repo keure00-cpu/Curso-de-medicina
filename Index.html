@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medicina Avançada | Curso Online</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#07111f;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(7,17,31,.96);
+    border-bottom:1px solid #1e3b55;
+}
+
+.nav{
+    max-width:1200px;
+    margin:auto;
+    padding:16px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.logo{
+    font-size:23px;
+    font-weight:bold;
+    color:#ffffff;
+}
+
+.logo span{
+    color:#2dd4bf;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.menu a{
+    color:#cbd5e1;
+    font-size:15px;
+}
+
+.menu a:hover{
+    color:#2dd4bf;
+}
+
+.btn{
+    border:none;
+    cursor:pointer;
+    border-radius:10px;
+    padding:13px 20px;
+    font-size:15px;
+    font-weight:bold;
+    transition:.25s;
+}
+
+.btn-primary{
+    background:#14b8a6;
+    color:#001b1a;
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+    background:#2dd4bf;
+}
+
+.btn-outline{
+    background:transparent;
+    border:1px solid #2dd4bf;
+    color:#2dd4bf;
+}
+
+.btn-outline:hover{
+    background:#2dd4bf;
+    color:#001b1a;
+}
+
+.hero{
+    padding:150px 20px 90px;
+    background:
+    radial-gradient(circle at top left,#123b52 0%,transparent 35%),
+    linear-gradient(135deg,#07111f,#0b1d2d);
+}
+
+.hero-content{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    gap:50px;
+    align-items:center;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 14px;
+    border-radius:30px;
+    background:#123b52;
+    color:#5eead4;
+    font-size:13px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:52px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#2dd4bf;
+}
+
+.hero p{
+    color:#b6c4d2;
+    font-size:18px;
+    max-width:650px;
+}
+
+.hero-buttons{
+    margin-top:28px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.hero-card{
+    background:#0d2031;
+    border:1px solid #23445b;
+    border-radius:25px;
+    padding:30px;
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+.hero-card h3{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.hero-info{
+    padding:13px 0;
+    border-bottom:1px solid #244054;
+    color:#cbd5e1;
+}
+
+.hero-info:last-child{
+    border-bottom:none;
+}
+
+.hero-info strong{
+    color:#2dd4bf;
+}
+
+section{
+    padding:80px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#94a3b8;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.stat{
+    background:#0d2031;
+    border:1px solid #23445b;
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+}
+
+.stat h3{
+    font-size:30px;
+    color:#2dd4bf;
+}
+
+.stat p{
+    color:#94a3b8;
+}
+
+.modules{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.module{
+    background:#0d2031;
+    border:1px solid #23445b;
+    border-radius:18px;
+    padding:25px;
+    transition:.25s;
+}
+
+.module:hover{
+    transform:translateY(-5px);
+    border-color:#2dd4bf;
+}
+
+.module-number{
+    width:45px;
+    height:45px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:12px;
+    background:#123b52;
+    color:#2dd4bf;
+    font-weight:bold;
+    margin-bottom:18px;
+}
+
+.module h3{
+    margin-bottom:10px;
+}
+
+.module p{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+.price-section{
+    background:linear-gradient(135deg,#0b1d2d,#0d2633);
+}
+
+.pricing{
+    max-width:500px;
+    margin:auto;
+    background:#0d2031;
+    border:2px solid #2dd4bf;
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+}
+
+.pricing h2{
+    font-size:28px;
+}
+
+.old-price{
+    color:#64748b;
+    text-decoration:line-through;
+    margin-top:20px;
+}
+
+.price{
+    font-size:55px;
+    font-weight:bold;
+    color:#2dd4bf;
+}
+
+.price small{
+    font-size:20px;
+}
+
+.pricing ul{
+    list-style:none;
+    text-align:left;
+    margin:25px 0;
+}
+
+.pricing li{
+    padding:9px 0;
+    color:#cbd5e1;
+}
+
+.pricing li:before{
+    content:"✓";
+    color:#2dd4bf;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.full-btn{
+    width:100%;
+}
+
+.student-area{
+    display:none;
+    padding-top:120px;
+    min-height:100vh;
+}
+
+.dashboard{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.dashboard-header{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.dashboard h1 span{
+    color:#2dd4bf;
+}
+
+.course-layout{
+    display:grid;
+    grid-template-columns:280px 1fr;
+    gap:25px;
+}
+
+.sidebar{
+    background:#0d2031;
+    border:1px solid #23445b;
+    border-radius:18px;
+    padding:20px;
+}
+
+.sidebar h3{
+    margin-bottom:15px;
+}
+
+.lesson-menu{
+    list-style:none;
+}
+
+.lesson-menu li{
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:7px;
+    cursor:pointer;
+    color:#cbd5e1;
+}
+
+.lesson-menu li:hover,
+.lesson-menu li.active{
+    background:#123b52;
+    color:#5eead4;
+}
+
+.lesson-content{
+    background:#0d2031;
+    border:1px solid #23445b;
+    border-radius:18px;
+    padding:35px;
+}
+
+.video-placeholder{
+    height:280px;
+    background:#07111f;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    margin:25px 0;
+    border:1px dashed #2dd4bf;
+}
+
+.play{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#14b8a6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    color:#001b1a;
+}
+
+.lesson-content p{
+    color:#b6c4d2;
+}
+
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    z-index:3000;
+}
+
+.modal-box{
+    width:100%;
+    max-width:420px;
+    background:#0d2031;
+    border:1px solid #23445b;
+    border-radius:20px;
+    padding:30px;
+    position:relative;
+}
+
+.close{
+    position:absolute;
+    right:18px;
+    top:12px;
+    cursor:pointer;
+    font-size:25px;
+    color:#94a3b8;
+}
+
+.modal-box h2{
+    margin-bottom:20px;
+}
+
+.modal-box input{
+    width:100%;
+    padding:14px;
+    margin-bottom:14px;
+    border-radius:9px;
+    border:1px solid #23445b;
+    background:#07111f;
+    color:white;
+}
+
+.modal-box p{
+    color:#94a3b8;
+    font-size:14px;
+    margin-top:15px;
+}
+
+.notice{
+    margin-top:15px;
+    color:#5eead4;
+    font-size:14px;
+}
+
+footer{
+    border-top:1px solid #1e3b55;
+    padding:30px 20px;
+    text-align:center;
+    color:#64748b;
+}
+
+@media(max-width:900px){
+
+    .hero-content,
+    .course-layout{
+        grid-template-columns:1fr;
+    }
+
+    .modules{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .menu{
+        display:none;
+    }
+}
+
+@media(max-width:600px){
+
+    .modules,
+    .stats{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .section-title h2{
+        font-size:28px;
+    }
+
+    .dashboard-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .video-placeholder{
+        height:200px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header id="header">
+    <div class="nav">
+        <div class="logo">MED<span>AVANÇADA</span></div>
+
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#curso">Curso</a>
+            <a href="#planos">Preço</a>
+            <a href="#" onclick="openLogin()">Login</a>
+        </nav>
+
+        <button class="btn btn-primary" onclick="openLogin()">Área do Aluno</button>
+    </div>
+</header>
+
+
+<main id="site">
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<div>
+
+<div class="badge">🩺 CURSO ONLINE • ACESSO DIGITAL</div>
+
+<h1>
+Estude <span>Medicina</span> de forma organizada
+e estruturada.
+</h1>
+
+<p>
+Uma plataforma educacional com conteúdos introdutórios
+e avançados organizados por módulos para auxiliar seus estudos.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#planos">
+<button class="btn btn-primary">
+Quero acessar o curso
+</button>
+</a>
+
+<a href="#curso">
+<button class="btn btn-outline">
+Ver conteúdo
+</button>
+</a>
+
+</div>
+
+</div>
+
+
+<div class="hero-card">
+
+<h3>📚 O que você encontrará</h3>
+
+<div class="hero-info">
+<strong>15+</strong> aulas educacionais
+</div>
+
+<div class="hero-info">
+<strong>10</strong> módulos organizados
+</div>
+
+<div class="hero-info">
+<strong>Online</strong> acesso à plataforma
+</div>
+
+<div class="hero-info">
+<strong>Certificado</strong> modelo de conclusão
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Uma plataforma para estudar melhor</h2>
+<p>Conteúdo organizado para facilitar a navegação e revisão.</p>
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h3>10</h3>
+<p>Módulos</p>
+</div>
+
+<div class="stat">
+<h3>15+</h3>
+<p>Aulas</p>
+</div>
+
+<div class="stat">
+<h3>Online</h3>
+<p>Plataforma digital</p>
+</div>
+
+<div class="stat">
+<h3>100%</h3>
+<p>Acesso digital</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="curso">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Conteúdo do Curso</h2>
+<p>Conheça alguns dos módulos disponíveis na plataforma.</p>
+</div>
+
+<div class="modules">
+
+<div class="module">
+<div class="module-number">01</div>
+<h3>Anatomia Humana</h3>
+<p>Estudo introdutório da organização estrutural do corpo humano.</p>
+</div>
+
+<div class="module">
+<div class="module-number">02</div>
+<h3>Fisiologia</h3>
+<p>Princípios fundamentais do funcionamento dos sistemas do organismo.</p>
+</div>
+
+<div class="module">
+<div class="module-number">03</div>
+<h3>Bioquímica</h3>
+<p>Fundamentos dos processos químicos relacionados à vida.</p>
+</div>
+
+<div class="module">
+<div class="module-number">04</div>
+<h3>Farmacologia</h3>
+<p>Introdução aos princípios gerais do estudo dos medicamentos.</p>
+</div>
+
+<div class="module">
+<div class="module-number">05</div>
+<h3>Microbiologia</h3>
+<p>Conceitos básicos sobre microrganismos e seus mecanismos.</p>
+</div>
+
+<div class="module">
+<div class="module-number">06</div>
+<h3>Imunologia</h3>
+<p>Visão geral sobre os mecanismos do sistema imunológico.</p>
+</div>
+
+<div class="module">
+<div class="module-number">07</div>
+<h3>Patologia</h3>
+<p>Fundamentos para o estudo das alterações e processos patológicos.</p>
+</div>
+
+<div class="module">
+<div class="module-number">08</div>
+<h3>Semiologia</h3>
+<p>Introdução educacional à avaliação e descrição de sinais e sintomas.</p>
+</div>
+
+<div class="module">
+<div class="module-number">09</div>
+<h3>Cardiologia</h3>
+<p>Conteúdo introdutório sobre o sistema cardiovascular.</p>
+</div>
+
+<div class="module">
+<div class="module-number">10</div>
+<h3>Neurologia</h3>
+<p>Introdução ao estudo do sistema nervoso.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="price-section" id="planos">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Acesso ao Curso</h2>
+<p>Faça sua inscrição e tenha acesso à plataforma.</p>
+</div>
+
+<div class="pricing">
+
+<h2>Medicina Avançada</h2>
+
+<p class="old-price">De R$ 197,90</p>
+
+<div class="price">
+<small>R$</small> 97,90
+</div>
+
+<p style="color:#94a3b8">
+Pagamento único
+</p>
+
+<ul>
+<li>Acesso à plataforma</li>
+<li>Todos os módulos disponíveis</li>
+<li>Área exclusiva do aluno</li>
+<li>Aulas organizadas</li>
+<li>Material complementar</li>
+</ul>
+
+<button class="btn btn-primary full-btn" onclick="buyCourse()">
+💳 Comprar Agora
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<section class="student-area" id="studentArea">
+
+<div class="dashboard">
+
+<div class="dashboard-header">
+
+<div>
+<h1>Olá, <span id="studentName">Aluno</span> 👋</h1>
+<p style="color:#94a3b8">
+Bem-vindo à sua área de estudos.
+</p>
+</div>
+
+<button class="btn btn-outline" onclick="logout()">
+Sair
+</button>
+
+</div>
+
+
+<div class="course-layout">
+
+<aside class="sidebar">
+
+<h3>📚 Aulas</h3>
+
+<ul class="lesson-menu">
+
+<li class="active" onclick="loadLesson(1,this)">
+01 - Anatomia Humana
+</li>
+
+<li onclick="loadLesson(2,this)">
+02 - Fisiologia
+</li>
+
+<li onclick="loadLesson(3,this)">
+03 - Bioquímica
+</li>
+
+<li onclick="loadLesson(4,this)">
+04 - Farmacologia
+</li>
+
+<li onclick="loadLesson(5,this)">
+05 - Microbiologia
+</li>
+
+<li onclick="loadLesson(6,this)">
+06 - Imunologia
+</li>
+
+<li onclick="loadLesson(7,this)">
+07 - Patologia
+</li>
+
+<li onclick="loadLesson(8,this)">
+08 - Semiologia
+</li>
+
+<li onclick="loadLesson(9,this)">
+09 - Cardiologia
+</li>
+
+<li onclick="loadLesson(10,this)">
+10 - Neurologia
+</li>
+
+</ul>
+
+</aside>
+
+
+<div class="lesson-content">
+
+<h2 id="lessonTitle">
+01 - Anatomia Humana
+</h2>
+
+<div class="video-placeholder">
+
+<div class="play">▶</div>
+
+<p style="margin-top:15px">
+Espaço reservado para a vídeo-aula
+</p>
+
+</div>
+
+<p id="lessonText">
+Nesta aula você estudará conceitos introdutórios sobre
+a organização e as estruturas do corpo humano.
+</p>
+
+<div style="margin-top:25px">
+
+<button class="btn btn-primary" onclick="completeLesson()">
+✓ Concluir Aula
+</button>
+
+</div>
+
+<p class="notice" id="lessonNotice"></p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<div class="modal" id="loginModal">
+
+<div class="modal-box">
+
+<span class="close" onclick="closeLogin()">×</span>
+
+<h2>Entrar na Plataforma</h2>
+
+<input
+type="text"
+id="nameInput"
+placeholder="Seu nome"
+>
+
+<input
+type="email"
+id="emailInput"
+placeholder="Seu e-mail"
+>
+
+<input
+type="password"
+id="passwordInput"
+placeholder="Sua senha"
+>
+
+<button
+class="btn btn-primary full-btn"
+onclick="login()"
+>
+Entrar
+</button>
+
+<p>
+Esta V1 utiliza um login demonstrativo no navegador.
+</p>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<p>
+© 2026 Medicina Avançada • Plataforma educacional
+</p>
+
+<p style="margin-top:8px;font-size:12px">
+Conteúdo educacional. Não substitui orientação médica,
+atendimento profissional ou protocolos clínicos.
+</p>
+
+</footer>
+
+
+<script>
+
+const lessons = {
+
+1:{
+title:"01 - Anatomia Humana",
+text:"Nesta aula você estudará conceitos introdutórios sobre a organização e as estruturas do corpo humano."
+},
+
+2:{
+title:"02 - Fisiologia",
+text:"Introdução aos princípios fundamentais relacionados ao funcionamento dos sistemas do organismo."
+},
+
+3:{
+title:"03 - Bioquímica",
+text:"Estudo dos fundamentos bioquímicos e processos relacionados ao funcionamento celular."
+},
+
+4:{
+title:"04 - Farmacologia",
+text:"Visão educacional sobre princípios gerais utilizados no estudo da farmacologia."
+},
+
+5:{
+title:"05 - Microbiologia",
+text:"Introdução aos principais conceitos relacionados aos microrganismos."
+},
+
+6:{
+title:"06 - Imunologia",
+text:"Estudo introdutório dos mecanismos e componentes do sistema imunológico."
+},
+
+7:{
+title:"07 - Patologia",
+text:"Conceitos fundamentais para compreender processos e alterações patológicas."
+},
+
+8:{
+title:"08 - Semiologia",
+text:"Conteúdo educacional introdutório sobre sinais, sintomas e descrição clínica."
+},
+
+9:{
+title:"09 - Cardiologia",
+text:"Introdução ao estudo do sistema cardiovascular."
+},
+
+10:{
+title:"10 - Neurologia",
+text:"Conceitos iniciais sobre o sistema nervoso e sua organização."
+}
+
+};
+
+
+function openLogin(){
+
+document.getElementById("loginModal").style.display="flex";
+
+}
+
+
+function closeLogin(){
+
+document.getElementById("loginModal").style.display="none";
+
+}
+
+
+function login(){
+
+const name = document.getElementById("nameInput").value.trim();
+
+const email = document.getElementById("emailInput").value.trim();
+
+const password = document.getElementById("passwordInput").value.trim();
+
+
+if(name === "" || email === "" || password === ""){
+
+alert("Preencha todos os campos.");
+
+return;
+
+}
+
+
+localStorage.setItem("medicinaUser",name);
+localStorage.setItem("medicinaLogged","true");
+
+enterStudentArea();
+
+}
+
+
+function enterStudentArea(){
+
+const user = localStorage.getItem("medicinaUser") || "Aluno";
+
+document.getElementById("studentName").innerText = user;
+
+document.getElementById("site").style.display="none";
+
+document.getElementById("header").style.display="none";
+
+document.getElementById("studentArea").style.display="block";
+
+document.getElementById("loginModal").style.display="none";
+
+window.scrollTo(0,0);
+
+}
+
+
+function logout(){
+
+localStorage.removeItem("medicinaLogged");
+
+document.getElementById("studentArea").style.display="none";
+
+document.getElementById("site").style.display="block";
+
+document.getElementById("header").style.display="block";
+
+window.scrollTo(0,0);
+
+}
+
+
+function loadLesson(id,element){
+
+document.getElementById("lessonTitle").innerText =
+lessons[id].title;
+
+document.getElementById("lessonText").innerText =
+lessons[id].text;
+
+
+document.querySelectorAll(".lesson-menu li").forEach(function(item){
+
+item.classList.remove("active");
+
+});
+
+element.classList.add("active");
+
+
+document.getElementById("lessonNotice").innerText="";
+
+}
+
+
+function completeLesson(){
+
+document.getElementById("lessonNotice").innerText =
+"✓ Aula marcada como concluída!";
+
+}
+
+
+function buyCourse(){
+
+/*
+COLOQUE AQUI O LINK DE PAGAMENTO.
+
+Exemplo:
+
+window.location.href =
+"https://seu-link-de-pagamento.com";
+
+*/
+
+alert(
+"Pagamento ainda não configurado.\n\nEnvie seu link do Mercado Pago e ele poderá ser conectado ao botão Comprar Agora."
+);
+
+}
+
+
+window.onload = function(){
+
+const logged = localStorage.getItem("medicinaLogged");
+
+if(logged === "true"){
+
+enterStudentArea();
+
+}
+
+};
+
+
+window.onclick = function(event){
+
+const modal = document.getElementById("loginModal");
+
+if(event.target === modal){
+
+closeLogin();
+
+}
+
+};
+
+</script>
+
+</body>
+</html>
