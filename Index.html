@@ -585,6 +585,16 @@ footer{
   }
 
 }
+
+/* Materiais PDF */
+.materials-section{margin-top:45px;padding-top:30px;border-top:1px solid var(--border)}
+.materials-description{color:var(--muted);margin:10px 0 25px}
+.materials-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.pdf-card{display:flex;align-items:center;gap:15px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;color:white;text-decoration:none;transition:.25s}
+.pdf-card:hover{transform:translateY(-3px);border-color:var(--primary)}
+.pdf-icon{font-size:30px}.pdf-info{flex:1}.pdf-info strong{display:block;color:var(--primary);font-size:13px;margin-bottom:5px}.pdf-info span{color:#d8e1e4}.pdf-button{background:var(--primary);color:#062126;padding:9px 12px;border-radius:8px;font-weight:bold;font-size:13px}
+@media(max-width:700px){.materials-grid{grid-template-columns:1fr}}
+
 </style>
 </head>
 
@@ -1010,6 +1020,27 @@ id="progressText">
 class="lessons"
 id="lessonsList">
 </div>
+<div class="materials-section">
+<h2>📚 Materiais de Estudo em PDF</h2>
+<p class="materials-description">Apostilas complementares para estudo e revisão dos conteúdos do curso.</p>
+<div class="materials-grid"><a href="pdfs/01-anatomia-humana.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 01</strong><span>Anatomia Humana</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/02-fisiologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 02</strong><span>Fisiologia Humana</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/03-bioquimica.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 03</strong><span>Bioquímica</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/04-farmacologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 04</strong><span>Farmacologia</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/05-microbiologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 05</strong><span>Microbiologia</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/06-imunologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 06</strong><span>Imunologia</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/07-patologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 07</strong><span>Patologia</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/08-semiologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 08</strong><span>Semiologia</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/09-cardiologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 09</strong><span>Cardiologia</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/10-neurologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 10</strong><span>Neurologia</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/11-endocrinologia.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 11</strong><span>Endocrinologia</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/12-pediatria.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 12</strong><span>Pediatria</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/13-medicina-preventiva.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 13</strong><span>Medicina Preventiva</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/14-estudo-de-exames.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 14</strong><span>Estudo de Exames</span></div><span class="pdf-button">Ver PDF</span></a>
+<a href="pdfs/15-revisao-final.pdf" target="_blank" class="pdf-card"><span class="pdf-icon">📄</span><div class="pdf-info"><strong>MÓDULO 15</strong><span>Revisão Final</span></div><span class="pdf-button">Ver PDF</span></a></div>
+<div class="notice"><strong>📖 Aviso educacional:</strong><br>Os materiais são destinados ao estudo e revisão acadêmica e não substituem formação profissional, supervisão adequada, diagnóstico ou atendimento médico.</div>
+</div>
+
 
 </div>
 
